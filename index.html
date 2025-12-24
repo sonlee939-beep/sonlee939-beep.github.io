@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的文档收藏夹</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <h1><i class="fa-solid fa-book-bookmark"></i> DevDocs Bookmark</h1>
+            <div class="actions">
+                <input type="text" id="searchInput" placeholder="搜索文档...">
+                <button id="addBtn" class="btn primary"><i class="fa-solid fa-plus"></i> 添加链接</button>
+                <button id="exportBtn" class="btn secondary"><i class="fa-solid fa-download"></i> 导出配置</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" id="contentArea">
+        </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>添加新文档</h2>
+            <form id="addForm">
+                <div class="form-group">
+                    <label>分类 (Category)</label>
+                    <input type="text" id="catInput" list="catList" required placeholder="例如: 前端开发">
+                    <datalist id="catList"></datalist>
+                </div>
+                <div class="form-group">
+                    <label>标题 (Title)</label>
+                    <input type="text" id="titleInput" required placeholder="例如: Vue.js 官方文档">
+                </div>
+                <div class="form-group">
+                    <label>链接 (URL)</label>
+                    <input type="url" id="urlInput" required placeholder="https://...">
+                </div>
+                <div class="form-group">
+                    <label>描述 (Description)</label>
+                    <textarea id="descInput" placeholder="简要描述..."></textarea>
+                </div>
+                <button type="submit" class="btn primary">保存到本地</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
